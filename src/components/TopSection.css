@@ -1,0 +1,62 @@
+
+.top-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2.4rem;
+}
+
+.top-upper {
+    display: flex;
+    width: 600px;
+    height: 250px;
+}
+
+.top-upper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.top-lower {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.top-links {
+    padding: 0.8rem 1.6rem;
+    width: max-content;
+    text-decoration: none;
+    color: var(--nt-600);
+    background-color: var(--nt-100);
+    border-radius: 4px;
+}
+
+.top-links.business {
+    background-color: var(--sc-100);
+}
+
+.top-links.tax {
+    background-color: var(--g-100);
+}
+
+.top-links.govt {
+    background-color: var(--t-100);
+}
+
+.top-links.business:hover {
+    color: var(--nt-050);
+    background-color: var(--sc-500);
+}
+
+.top-links.tax:hover {
+    color: var(--nt-050);
+    background-color: var(--g-400);
+}
+
+.top-links.govt:hover {
+    color: var(--nt-050);
+    background-color: var(--t-400);
+}
