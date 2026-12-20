@@ -1,6 +1,15 @@
 
 .section {
-    margin-bottom: 2rem;
+    margin: 4rem clamp(1.2rem, 5vw, 8rem);
+}
+
+.section-abn {
+    display: flex;
+    justify-content: center;
+}
+
+.section-abn span {
+    margin: 0 8px;
 }
 
 .link {
@@ -19,4 +28,123 @@
     background-color: currentColor;
     bottom: 0.1em;
     left: 0;
+}
+
+.home-main-wrapper {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: 16px;
+}
+
+.home-main-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.home-grid-upper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto repeat(6, minmax(48px, auto)) auto;
+    gap: 16px;
+}
+
+.home-upper-card {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 8;
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--nt-100);
+    border-top: 4px solid var(--p-400);
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgb(6 7 8 / 5%);
+    gap: 0;
+}
+
+.subgrid-title {
+    padding: 2rem 2rem 1.6rem;
+    background: var(--nt-050);
+    border-bottom: 1px solid var(--nt-100);
+}
+
+.subgrid-title h3 {
+    margin: 0;
+    color: var(--nt-700);
+    overflow-wrap: anywhere;
+}
+
+.subgrid-main {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: 2 / span 6;
+    gap: 0;
+}
+
+.subgrid-main-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--nt-050);
+    transition: background-color 150ms ease;
+}
+
+.subgrid-main-item:last-child {
+    border-bottom: none;
+}
+
+.subgrid-main-item a {
+    flex: 1;
+    min-width: 0;
+    text-decoration: none;
+    color: var(--p-400);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.subgrid-main-item a:focus-visible {
+    outline: 2px solid var(--p-400);
+    outline-offset: 3px;
+}
+
+.subgrid-main-item svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+    flex-shrink: 0;
+    color: var(--p-400);
+}
+
+.subgrid-main-item:hover,
+.subgrid-main-item:focus-within {
+    background: var(--p-050);
+}
+
+.subgrid-lower {
+    padding: 1.6rem 2rem 2rem;
+    border-top: 1px solid var(--nt-100);
+}
+
+.subgrid-lower button {
+    width: 100%;
+    height: auto;
+    min-height: 44px;
+    margin: 0;
+    background: var(--p-400);
+    color: #fff;
+    font-weight: 700;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.subgrid-lower button:hover {
+    background: var(--p-500);
+}
+
+.subgrid-lower button:focus-visible {
+    outline: 2px solid var(--p-400);
+    outline-offset: 3px;
 }

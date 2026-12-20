@@ -1,10 +1,15 @@
 
+.search-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
 .search-cont {
     display: flex;
     flex-direction: column;
     gap: 8px;
-    margin-bottom: 1.2rem;
-    width: 100%;
+    max-width: 1200px;
+    width: 600px;
 }
 
 .search {
