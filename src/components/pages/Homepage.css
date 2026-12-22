@@ -58,7 +58,7 @@
 .home-main-cont {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 60px;
 }
 
 .home-grid-upper {
@@ -176,6 +176,47 @@
     align-items: center;
     gap: 16px;
     box-shadow: var(--shadow-light);
+    padding: 2rem;
+    border-radius: 4px;
+}
+
+.home-grid-lower {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    width: 100%;
+    gap: 16px;
+}
+
+.home-lower-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+}
+
+.lower-card-top {
+    width: 100%;
+}
+
+.lower-card-top img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.lower-card-header {
+    padding: 3.2rem 2rem 1.6rem;
+}
+
+.lower-card-text {
+    padding: 0 2rem 3.2rem;
+}
+
+.lower-card-text p {
+    margin: 0;
 }
 
 .home-sidebar {

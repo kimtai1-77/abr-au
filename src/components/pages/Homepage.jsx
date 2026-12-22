@@ -2,6 +2,9 @@
 import { useState } from "react";
 import { SearchBar } from "@/components/SearchBar";
 import { featureNotBuilt } from "@/utils/alertPopups";
+import bussinessImg from '@/assets/images/de-abr-dark.jpeg';
+import nfpImg from '@/assets/images/np-img-dark.jpeg';
+import myID from '@/assets/images/my-id-dark.jpeg'
 import Button from "@/components/ui/Button";
 import './Homepage.css'
 
@@ -220,7 +223,53 @@ const [input, setInput] = useState("");
                     </div>
 
                     <div className="home-grid-lower">
+                        <div className="home-lower-card">
+                            <div className="lower-card-top">
+                                <img src={bussinessImg} alt="Business" />
+                            </div>
+                            <div className="lower-card-header">
+                                <a href="">
+                                    <h3>Manage your authorisations</h3>
+                                </a>
+                            </div>
+                            <div className="lower-card-text">
+                                <p>
+                                    To access online services on behalf of a business you must be authorised. Watch our short video on how to connect with myID and RAM.
+                                </p>
+                            </div>
+                        </div>
 
+                        <div className="home-lower-card">
+                            <div className="lower-card-top">
+                                <img src={nfpImg} alt="not-for-profit image" />
+                            </div>
+                            <div className="lower-card-header">
+                                <a href="">
+                                    <h3>How to lodge the NFP self review return</h3>
+                                </a>
+                            </div>
+                            <div className="lower-card-text">
+                                <p>
+                                    Watch our webinar on how to prepare and lodge the annual not-for-profit (NFP) self-review return.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div className="home-lower-card">
+                            <div className="lower-card-top">
+                                <img src={myID} alt="Business" />
+                            </div>
+                            <div className="lower-card-header">
+                                <a href="" className="link">
+                                    <h3>myGovID is now myID</h3>
+                                </a>
+                            </div>
+                            <div className="lower-card-text">
+                                <p>
+                                    The Australian Government’s Digital ID app is now known as myID. Find out about the change.
+                                </p>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div className="home-sidebar">
