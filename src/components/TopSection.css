@@ -4,12 +4,13 @@
     flex-direction: column;
     align-items: center;
     margin-bottom: 2.4rem;
+    border-bottom: 4px solid var(--nt-100);
 }
 
 .top-upper {
     display: flex;
-    width: 300px;
-    height: 150px;
+    width: clamp(220px, 22vw, 300px);
+    height: clamp(110px, 11vw, 150px);
 }
 
 .top-upper img {
@@ -21,42 +22,112 @@
 .top-lower {
     display: flex;
     justify-content: center;
-    gap: 12px;
+    gap: 0;
     width: 100%;
 }
 
+.top-lower-item {
+    position: relative;
+    display: flex;
+    flex: 1;
+    min-width: 0;
+}
+
+.top-lower-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 1.2rem;
+    right: 0;
+    bottom: 1.2rem;
+    width: 1px;
+    background-color: var(--p-200);
+    pointer-events: none;
+}
+
+.top-lower-item svg {
+    display: none;
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
 .top-links {
-    padding: 0.8rem 1.6rem;
-    width: max-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 44px;
+    min-width: 0;
+    padding: 0.8rem clamp(1.2rem, 2.5vw, 2.8rem);
+    gap: 8px;
     text-decoration: none;
-    color: var(--nt-600);
-    background-color: var(--nt-100);
-    border-radius: 4px;
+    text-align: center;
+    font-weight: 600;
+    color: var(--nt-050);
+    background-color: var(--p-400);
+    border-radius: 0;
+    transition: color 150ms ease, background-color 150ms ease;
+}
+
+.top-links h3 {
+    color: var(--nt-050);
+    margin-top: 0.5rem;
+    transition: color 150ms ease, transform 150ms ease;
+}
+
+.top-links h3:hover {
+    color: var(--sc-100);
+    transform: scale(1.03);
+}
+
+.top-links:focus-visible {
+    outline: 2px solid var(--p-400);
+    outline-offset: 3px;
 }
 
 .top-links.business {
-    background-color: var(--sc-100);
+    background-color: var(--sc-500);
 }
 
 .top-links.tax {
-    background-color: var(--g-100);
+    background-color: var(--g-400);
 }
 
 .top-links.govt {
-    background-color: var(--t-100);
+    background-color: var(--t-400);
 }
 
 .top-links.business:hover {
     color: var(--nt-050);
-    background-color: var(--sc-500);
+    background-color: var(--sc-400);
 }
 
 .top-links.tax:hover {
     color: var(--nt-050);
-    background-color: var(--g-400);
+    background-color: var(--g-300);
 }
 
 .top-links.govt:hover {
     color: var(--nt-050);
-    background-color: var(--t-400);
+    background-color: var(--t-300);
+}
+
+@media (max-width: 768px) {
+    .top-lower {
+        flex-direction: column;
+    }
+
+    .top-lower-item:not(:last-child)::after {
+        top: auto;
+        right: 1.2rem;
+        bottom: 0;
+        left: 1.2rem;
+        width: auto;
+        height: 1px;
+    }
+
+    .top-links {
+        width: 100%; 
+    }
 }

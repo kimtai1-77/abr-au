@@ -19,3 +19,15 @@ button {
     background-color: var(--nt-50);
     border: 1px solid var(--nt-200);
 }
+
+main.business {
+    background-color: var(--g-400);
+}
+
+main.tax {
+    background-color: var(--t-400);
+}
+
+main.govt {
+    background-color: var(--b-400);
+}
