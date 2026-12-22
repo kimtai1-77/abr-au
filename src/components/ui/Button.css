@@ -12,12 +12,12 @@ button {
 }
 
 .main {
-    background-color: var(--p-100);
+    background-color: var(--p2-200);
 }
 
 .sec {
-    background-color: var(--nt-50);
-    border: 1px solid var(--nt-200);
+    background-color: var(--nt2-100);
+    border: 1px solid var(--nt2-300);
 }
 
 main.business {

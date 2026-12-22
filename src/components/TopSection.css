@@ -4,7 +4,7 @@
     flex-direction: column;
     align-items: center;
     margin-bottom: 2.4rem;
-    border-bottom: 4px solid var(--nt-100);
+    border-bottom: 4px solid var(--sc2-50);
 }
 
 .top-upper {
@@ -40,7 +40,7 @@
     right: 0;
     bottom: 1.2rem;
     width: 1px;
-    background-color: var(--p-200);
+    background-color: var(--p2-300);
     pointer-events: none;
 }
 
@@ -64,14 +64,14 @@
     text-decoration: none;
     text-align: center;
     font-weight: 600;
-    color: var(--nt-050);
-    background-color: var(--p-400);
+    color: var(--nt2-25);
+    background-color: var(--p2-500);
     border-radius: 0;
     transition: color 150ms ease, background-color 150ms ease;
 }
 
 .top-links h3 {
-    color: var(--nt-050);
+    color: var(--nt2-25);
     margin-top: 0.5rem;
     transition: color 150ms ease, transform 150ms ease;
 }
@@ -82,7 +82,7 @@
 }
 
 .top-links:focus-visible {
-    outline: 2px solid var(--p-400);
+    outline: 2px solid var(--p2-500);
     outline-offset: 3px;
 }
 
@@ -99,17 +99,17 @@
 }
 
 .top-links.business:hover {
-    color: var(--nt-050);
+    color: var(--nt2-25);
     background-color: var(--sc-400);
 }
 
 .top-links.tax:hover {
-    color: var(--nt-050);
+    color: var(--nt2-25);
     background-color: var(--g-300);
 }
 
 .top-links.govt:hover {
-    color: var(--nt-050);
+    color: var(--nt2-25);
     background-color: var(--t-300);
 }
 

@@ -4,7 +4,7 @@
 }
 
 .section.abn {
-    /* background-color: var(--p-050); */
+    background-color: var(--p2-25);
     padding: 1.2rem 1.6rem;
 }
 
@@ -19,13 +19,13 @@
     width: 24px;
     height: 24px;
     flex-shrink: 0;
-    fill: var(--sc-500);
+    fill: var(--p2-400);
 }
 
 .section-abn p {
     max-width: none;
     margin: 0;
-    color: var(--sc-500);
+    color: var(--p2-500);
     line-height: 1.5;
 }
 
@@ -36,21 +36,22 @@
 .link {
     display: inline;
     position: relative;
-    color: var(--p-300);
+    color: var(--p2-400);
     cursor: pointer;
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
 
 .link:hover {
-    color: var(--sc-500);
+    color: var(--sc2-500);
     transform: scale(1.01);
+    font-weight: 600;
 }
 
 .home-main-wrapper {
     display: grid;
     grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr);
-    gap: 16px;
+    gap: 60px;
     padding-top: 1.2rem;
 }
 
@@ -62,7 +63,7 @@
 
 .home-grid-upper {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 400px));
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
     grid-template-rows: auto repeat(6, minmax(48px, auto)) auto;
     justify-content: center;
     gap: 16px;
@@ -75,18 +76,16 @@
     min-width: 0;
     overflow: hidden;
     background: #fff;
-    border: 1px solid var(--nt-100);
+    border: 1px solid var(--nt2-200);
     border-radius: 4px;
-    border-top-left-radius: 0;
-    border-top-right-radius: 0;
-    box-shadow: 0 2px 16px var(--nt-100);
+    box-shadow: var(--shadow-mid);
     gap: 0;
 }
 
 .subgrid-title {
     padding: 1.6rem 2rem 1.4rem;
-    background: var(--p-050);
-    border-bottom: 1px solid var(--p-300);
+    background: var(--nt2-25);
+    border-bottom: 1px solid var(--p2-400);
 }
 
 .subgrid-title h3 {
@@ -108,7 +107,7 @@
     gap: 8px;
     min-width: 0;
     padding: 0.8rem 2rem;
-    border-bottom: 1px solid var(--nt-050);
+    border-bottom: 1px solid var(--nt2-25);
     transition: background-color 150ms ease;
 }
 
@@ -120,13 +119,13 @@
     flex: 1;
     min-width: 0;
     text-decoration: none;
-    color: var(--nt-400);
+    color: var(--nt2-500);
     font-weight: 600;
     overflow-wrap: anywhere;
 }
 
 .subgrid-main-item a:focus-visible {
-    outline: 2px solid var(--p-400);
+    outline: 2px solid var(--p2-500);
     outline-offset: 3px;
 }
 
@@ -135,20 +134,18 @@
     height: 20px;
     fill: currentColor;
     flex-shrink: 0;
-    color: var(--p-400);
+    color: var(--p2-500);
 }
 
 .subgrid-main-item:hover,
 .subgrid-main-item:focus-within {
-    background: var(--nt-050);
-    border-top: 1px solid var(--sc-100);
-    border-bottom: 1px solid var(--sc-100);
+    background: var(--p2-25);
     transform: scale(1.02);
 }
 
 .subgrid-lower {
     padding: 1.2rem 2rem 1.6rem;
-    /*border-top: 1px solid var(--nt-100);*/
+    /*border-top: 1px solid var(--nt2-100);*/
     margin-top: 1.2rem;
 }
 
@@ -157,8 +154,8 @@
     height: auto;
     min-height: 48px;
     margin: 0;
-    background: var(--p-400);
-    color: var(--nt-050);
+    background: var(--p2-500);
+    color: var(--nt2-25);
     font-weight: 700;
     white-space: normal;
     overflow-wrap: anywhere;
@@ -168,21 +165,17 @@
     background-color: var(--g-400);
 }
 
-.subgrid-lower button.tax {
-    background-color: var(--t-400);
-}
-
-.subgrid-lower button.govt {
-    background-color: var(--b-400);
-}
-
-.subgrid-lower button:hover {
-    background: var(--p-300);
-}
-
 .subgrid-lower button:focus-visible {
-    outline: 2px solid var(--p-400);
+    outline: 2px solid var(--p2-500);
     outline-offset: 3px;
+}
+
+.home-grid-mid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    box-shadow: var(--shadow-light);
 }
 
 .home-sidebar {
@@ -195,21 +188,21 @@
 .sidebar-card {
     min-width: 0;
     background: #fff;
-    border: 1px solid var(--nt-100);
+    border: 1px solid var(--nt2-200);
     border-radius: 0 0 4px 4px;
-    box-shadow: 0 2px 16px var(--nt-100);
+    box-shadow: var(--shadow-mid);
     padding-bottom: 1.6rem;
 }
 
 .sidebar-card-title {
     padding: 1.6rem 2rem;
-    background: var(--nt-050);
+    background: var(--nt2-25);
     border-bottom: 1px solid var(--sc-100);
 }
 
 .sidebar-card-title h3 {
     margin: 0;
-    color: var(--nt-600);
+    color: var(--nt2-700);
     overflow-wrap: anywhere;
 }
 
@@ -227,7 +220,7 @@
 
 .sidebar-card-text a {
     padding: 0.8rem 0;
-    border-bottom: 1px solid var(--nt-050);
+    border-bottom: 1px solid var(--nt2-25);
     /*font-weight: 600;*/
     overflow-wrap: anywhere;
 }
@@ -237,7 +230,7 @@
 }
 
 .sidebar-card-text a:focus-visible {
-    outline: 2px solid var(--p-400);
+    outline: 2px solid var(--p2-500);
     outline-offset: 3px;
 }
 

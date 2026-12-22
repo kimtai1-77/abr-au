@@ -1,5 +1,5 @@
 
-import abrLogo from '@/assets/logos/logo-abr-nt-400.png'
+import abrLogo from '@/assets/logos/logo-abr-green-nt-600.png'
 import './TopSection.css'
 
 export function TopSection() {

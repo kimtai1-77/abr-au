@@ -214,7 +214,9 @@ const [input, setInput] = useState("");
                     </div>
 
                     <div className="home-grid-mid">
-
+                        <h2>Have you been contacted about your ABN?</h2>
+                        <p>We may contact you for an ABN entitlement review or because we have identified your ABN as potentially inactive.</p>
+                        <a href="" className="link">Click here if you have been contacted</a>
                     </div>
 
                     <div className="home-grid-lower">
@@ -244,7 +246,6 @@ const [input, setInput] = useState("");
                         </div>
                     </div>
                 </div>
-
             </div>
         </div>
     </>

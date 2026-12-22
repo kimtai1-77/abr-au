@@ -14,56 +14,95 @@
     --heading2: "Nunito", sans-serif;
     --body2: "Nunito Sans", sans-serif;
 
+    --shadow-light: 0 2px 16px var(--nt2-100);
+    --shadow-mid: 0 2px 16px var(--nt2-200);
+    --shadow-heavy: 0 2px 16px var(--nt2-400);
+
     /* Against amber (sc) */
-    --nt2-050: #f1f1f0;
-    --nt2-50: #e3e2e2;
-    --nt2-100: #c7c6c5;
-    --nt2-200: #aaa9a7;
-    --nt2-300: #8e8d8a;
-    --nt2-400: #72706d;
-    --nt2-500: #5b5a57;
-    --nt2-600: #444341;
-    --nt2-700: #2e2d2c;
-    --nt2-800: #171616;
-    --nt2-900: #0b0b0b;
+    --nt-sc-25: #f1f1f0;
+    --nt-sc-50: #e3e2e2;
+    --nt-sc-100: #c7c6c5;
+    --nt-sc-200: #aaa9a7;
+    --nt-sc-300: #8e8d8a;
+    --nt-sc-400: #72706d;
+    --nt-sc-500: #5b5a57;
+    --nt-sc-600: #444341;
+    --nt-sc-700: #2e2d2c;
+    --nt-sc-800: #171616;
+    --nt-sc-900: #0b0b0b;
 
-    --nt-050: #ececed;
-    --nt-50: #d9dadb;
-    --nt-100: #b3b5b8;
-    --nt-200: #8d8f94;
-    --nt-300: #676a71;
-    --nt-400: #41454d;
-    --nt-500: #34373e;
-    --nt-600: #27292e;
-    --nt-700: #1a1c1f;
-    --nt-800: #0d0e0f;
-    --nt-900: #060708;
+    --nt-25:  #f1f1f4;
+    --nt-50:  #e1e2e6;
+    --nt-100: #c5c6cd;
+    --nt-200: #a4a6b0;
+    --nt-300: #828490;
+    --nt-400: #60636e;
+    --nt-500: #434650;
+    --nt-600: #32343d;
+    --nt-700: #23252b;
+    --nt-800: #15161b;
+    --nt-900: #090a0d;
 
-    --p-050: #e8ebf2;
-    --p-50: #d1d7e4;
-    --p-100: #a3afc9;
-    --p-200: #7687ae;
-    --p-300: #485f93;
-    --p-400: #1a3778;
-    --p-500: #152c60;
-    --p-600: #102148;
-    --p-700: #0a1630;
-    --p-800: #050b18;
-    --p-900: #03050c;
+    --nt2-25: #eeeeee;
+    --nt2-50: #dcdddd;
+    --nt2-100: #babbbb;
+    --nt2-200: #979a9a;
+    --nt2-300: #757878;
+    --nt2-400: #525656;
+    --nt2-500: #424545;
+    --nt2-600: #313434;
+    --nt2-700: #212222;
+    --nt2-800: #101111;
+    --nt2-900: #080808;
 
-    --sc-050: #f9f2e8;
-    --sc-50: #f3e5d1;
-    --sc-100: #e7cba3;
-    --sc-200: #dcb176;
-    --sc-300: #d09748;
-    --sc-400: #c47d1a;
-    --sc-500: #9d6415;
-    --sc-600: #764b10;
-    --sc-700: #4e320a;
-    --sc-800: #271905;
-    --sc-900: #140c03;
+    --p-25:  #eef0f7;
+    --p-50:  #d9deef;
+    --p-100: #b2bde0;
+    --p-200: #8798cd;
+    --p-300: #5d73b8;
+    --p-400: #38529e;
+    --p-500: #1f3982;
+    --p-600: #172b66;
+    --p-700: #101e4a;
+    --p-800: #0a1330;
+    --p-900: #05091a;
 
-    --t-050: #f2e8ec;
+    --p2-25:  #ebf3f2;
+    --p2-50:  #d1e5e2;
+    --p2-100: #a2cbc6;
+    --p2-200: #6eaea6;
+    --p2-300: #418a81;
+    --p2-400: #22635b;
+    --p2-500: #1a4f49;
+    --p2-600: #133c37;
+    --p2-700: #0c2926;
+    --p2-800: #061614;
+    --p2-900: #030303;
+
+    --sc2-25:  #fcf6e6;
+    --sc2-50:  #f7e8c0;
+    --sc2-100: #efd184;
+    --sc2-200: #e7b94c;
+    --sc2-300: #e0a828;
+    --sc2-400: #d49b1a;
+    --sc2-500: #ad7b14;
+    --sc2-600: #855c0f;
+    --sc2-700: #5e3f0a;
+    --sc2-800: #382406;
+
+    --sc-25:  #fbf5ea;
+    --sc-50:  #f6e9d2;
+    --sc-100: #edd2a4;
+    --sc-200: #e2b770;
+    --sc-300: #d89e40;
+    --sc-400: #cc861e;
+    --sc-500: #b06f14;
+    --sc-600: #8c550e;
+    --sc-700: #663c09;
+    --sc-800: #3f2405;
+    --sc-900: #1e1002;
+
+    --t-25: #f2e8ec;
     --t-50: #e4d1d8;
     --t-100: #c9a3b2;
     --t-200: #ae768b;
@@ -82,6 +121,38 @@
     --g-500: #1c5625;
     --g-600: #15401c;
     --g-700: #0e2b12;
+
+    --info-100: #e7f2fc;
+    --info-200: #b9dbf7;
+    --info-300: #7dbbf0;
+    --info-400: #3b94e0;
+    --info-500: #2271b8;
+    --info-600: #185287;
+    --info-700: #103659;
+
+    --success-100: #e5f6ec;
+    --success-200: #b3e5c9;
+    --success-300: #73cb9d;
+    --success-400: #36a86d;
+    --success-500: #1f8250;
+    --success-600: #165e3a;
+    --success-700: #0e3d25;
+
+    --warning-100: #fef5dc;
+    --warning-200: #f9e39e;
+    --warning-300: #ecc657;
+    --warning-400: #d4a11e;
+    --warning-500: #a67b12;
+    --warning-600: #7a590c;
+    --warning-700: #4f3907;
+
+    --error-100: #fde8e8;
+    --error-200: #f9b8b8;
+    --error-300: #f07d7d;
+    --error-400: #dc3f3f;
+    --error-500: #b92b2b;
+    --error-600: #8c1f1f;
+    --error-700: #5c1414;
 }
 
 html {
@@ -96,10 +167,10 @@ html {
 
 body {
   margin: 0;
-  background-color: white;
-  color: var(--nt-800);
+  background-color: var(--nt-25);
+  color: var(--nt-500);
   font-family: var(--body2);
-  font-size: clamp(1.5rem, 1.45rem + 0.35vw, 1.8rem); 
+  font-size: clamp(1.6rem, 1.45rem + 0.35vw, 1.8rem); 
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   position: relative;
@@ -107,7 +178,7 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--heading);
-  color: var(--nt-500);
+  color: var(--nt-900);
   margin-top: 0;
 }
 
@@ -174,7 +245,7 @@ h2 + h3 {
 
 p {
   font-size: clamp(1.6rem, 1.45rem + 0.35vw, 1.8rem); 
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.6;
   margin: 0 0 1.25em;
   max-width: 68ch;
