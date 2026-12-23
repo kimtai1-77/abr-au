@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { SearchBar } from "@/components/SearchBar";
 import { featureNotBuilt } from "@/utils/alertPopups";
+import abrLogo from '@/assets/logos/logo-abr-green-nt-50.png'
 import bussinessImg from '@/assets/images/de-abr-dark.jpeg';
 import nfpImg from '@/assets/images/np-img-dark.jpeg';
 import myID from '@/assets/images/my-id-dark.jpeg'
@@ -52,6 +53,7 @@ const [input, setInput] = useState("");
                                         <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/>
                                     </svg>
                                 </div>
+                                
                                 <div className="subgrid-main-item">
                                     <a href=""><p>Apply for an ABN</p></a>
                                     <svg
@@ -215,8 +217,9 @@ const [input, setInput] = useState("");
                             </div>
                         </div>
                     </div>
+                </div>
 
-                    <div className="home-grid-mid">
+                <div className="home-grid-mid">
                         <h2>Have you been contacted about your ABN?</h2>
                         <p>We may contact you for an ABN entitlement review or because we have identified your ABN as potentially inactive.</p>
                         <a href="" className="link">Click here if you have been contacted</a>
@@ -228,7 +231,7 @@ const [input, setInput] = useState("");
                                 <img src={bussinessImg} alt="Business" />
                             </div>
                             <div className="lower-card-header">
-                                <a href="">
+                                <a href="" className="link">
                                     <h3>Manage your authorisations</h3>
                                 </a>
                             </div>
@@ -244,7 +247,7 @@ const [input, setInput] = useState("");
                                 <img src={nfpImg} alt="not-for-profit image" />
                             </div>
                             <div className="lower-card-header">
-                                <a href="">
+                                <a href="" className="link">
                                     <h3>How to lodge the NFP self review return</h3>
                                 </a>
                             </div>
@@ -271,7 +274,7 @@ const [input, setInput] = useState("");
                             </div>
                         </div>
                     </div>
-                </div>
+
                 <div className="home-sidebar">
                     <div className="sidebar-card">
                         <div className="sidebar-card-title">
@@ -293,6 +296,133 @@ const [input, setInput] = useState("");
                             <a href="" className="link">Systems maintenance and issues</a>
                             <a href="" className="link">Communication to ABN holders</a>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="section footer-section">
+            <div className="footer-wrapper">
+                <div className="footer-column">
+                    <div className="footer-heading">
+                        <h4>Who we are</h4>
+                    </div>
+                    <div className="footer-text">
+                        <div className="footer-text-row">
+                            <a href=""><p>Our work</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Business Registry Strategic Advisory Council</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="footer-column">
+                    <div className="footer-heading">
+                        <h4>General information</h4>
+                    </div>
+                    <div className="footer-text">
+                        <div className="footer-text-row">
+                            <a href=""><p>Accessibility</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Copyright</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Disclaimer</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Making a false or misleading statement</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Accessing our online services with myID and RAM</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Proof of identity for non-residents</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Scheduled site maintenance</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Sitemap</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Security of information</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="footer-column">
+                    <div className="footer-heading">
+                        <h4>Contact us</h4>
+                    </div>
+                    <div className="footer-text">
+                        <div className="footer-text-row">
+                            <a href=""><p>Contact the ABR</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Complains, objections and appeals</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Feedback</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="footer-column">
+                    <div className="footer-heading">
+                        <h4>Media centre</h4>
+                    </div>
+                    <div className="footer-text">
+                        <div className="footer-text-row">
+                            <a href=""><p>Featured news</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Communication to ABN holders</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="footer-column">
+                    <div className="footer-heading">
+                        <h4>Related sites</h4>
+                    </div>
+                    <div className="footer-text">
+                        <div className="footer-text-row">
+                            <a href=""><p>ABN lookup</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Australian Business Registry Services</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Australian Taxation Office</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Australian Securities and Investments Commission</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>Standard Business Reporting</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>business.gov.au</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>myID</p></a>
+                        </div>
+                        <div className="footer-text-row">
+                            <a href=""><p>RAM</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="footer-acknowledgement">
+                    We acknowledge the Traditional Owners and Custodians of Country throughout Australia and their continuing connection to land, waters and community. We pay our respect to them and their cultures, and Elders past and present.
+                </div>
+                <div className="footer-close">
+                    <div className="footer-logo-cont">
+                        <img src={abrLogo} alt="ABR Logo" />
+                    </div>
+                    <div className="copyright-cont">
+                        <p>&copy; {new Date().getFullYear()} Australian Business Registry Services</p>
                     </div>
                 </div>
             </div>
