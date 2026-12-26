@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "abr-au",
+  "name": "abr-gov",
   "compatibility_date": "2026-12-10",
 
   // Static assets — matches what is currently deployed (SPA fallback)
@@ -11,7 +11,7 @@
 
   // Keeps the existing custom domain on every deploy
   "routes": [
-    { "pattern": "abr-au.pathwise.systems", "custom_domain": true }
+    { "pattern": "abr-gov.pathwise.systems", "custom_domain": true }
   ],
 
   "observability": {
